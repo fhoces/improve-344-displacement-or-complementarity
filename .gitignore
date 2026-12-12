@@ -1,0 +1,6 @@
+*.csv
+*.pdf
+*.zip
+__pycache__/
+improved/test/tmp/
+improved/code/rubric_appendix_A.txt

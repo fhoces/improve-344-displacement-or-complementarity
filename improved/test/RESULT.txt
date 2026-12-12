@@ -1,0 +1,22 @@
+Execution tests of the code of row 344 (made-up files: verdicts only; prop99 is real public data)
+scores_hand_example	passed
+scores_E3_weight_zero_but_exposed	passed
+labels_prompt_has_E0_to_E3	passed
+labels_stub_client_parse	passed
+chain_01_scores_and_panel_run	passed
+panel_balanced_22_quarters	passed
+panel_quartile_2_dropped	passed
+chain_05_sdid_runs	passed
+chain_06_poisson_runs	passed
+sdid_planted_effect_in_95_interval	passed
+poisson_planted_effect_in_95_interval	passed
+sdid_vs_R_estimate_1e-6	passed
+sdid_bootstrap_se_vs_R_within_25pct	passed
+ppml_drops_all_zero_unit	passed
+ppml_vs_statsmodels_dummies_1e-6	passed
+ppml_vs_fixest_estimate_1e-6	passed
+ppml_vs_fixest_clustered_se_1e-4_relative	passed
+run_all_end_to_end_on_onet27_2_tasks	passed
+sdid_prop99_tau_vs_R	passed
+sdid_prop99_weights_vs_R	passed
+sdid_prop99_vs_published_-15.6	passed

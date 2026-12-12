@@ -1,0 +1,9 @@
+file	source	date	sha256
+db_25_1_text.zip	https://www.onetcenter.org/dl_files/database/db_25_1_text.zip (O*NET 25.1 database, text files, U.S. Department of Labor, Employment and Training Administration; CC BY 4.0)	2026-12-11	24c0097bc8eab49acc5e70863f65e81d36a582cfc40369a2587489912cc8c922
+onet25_1/Task Statements.txt	extracted from db_25_1_text.zip	2026-12-11	ec5fa3dec99c2205310450ae42b224a390cbbaa8e4ab8dc9306359ebefc3c2b6
+onet25_1/Task Ratings.txt	extracted from db_25_1_text.zip	2026-12-11	2a974d0a3a8ff35952b280d896d62df41c004c77b406fad8ab39a01663248285
+onet25_1/Task Categories.txt	extracted from db_25_1_text.zip	2026-12-11	809617e3686a71d00357b957ce6238e3b542a008d6f61b1a724b27e7be091aca
+eloundou_full_labelset.tsv	data/full_labelset.tsv from GPTs-are-GPTs-main.zip (public package of Eloundou et al., GPTs are GPTs), copy of census row 29 materials, zip sha256 34467c2778116a85013beffa6ca74fbbda35f900653a37a1324f14055ff61424	2026-12-11	094378905e1f3349e50a9a83dc69643a2ef227954d611c8316a46da08cb3d8de
+db_27_2_text.zip	https://www.onetcenter.org/dl_files/database/db_27_2_text.zip (O*NET 27.2 database, text files, same publisher and licence)	2026-12-11	e5f89d41a7dcb4adf93622037a83ac93a8a1e73f2b34115e5b3de423681b843c
+onet27_2/Task Statements.txt	extracted from db_27_2_text.zip	2026-12-11	2f64d2f0cd978d23afc7ab265debd76d334b6b75feec83d78434e30d4fac9678
+onet27_2/Task Ratings.txt	extracted from db_27_2_text.zip	2026-12-11	c9aeadb26fce0134b6e1c0d44654b1c7e6819b8514fd489f9817836804a11bb4

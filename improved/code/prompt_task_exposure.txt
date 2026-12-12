@@ -1,0 +1,12 @@
+# Prompt template for one O*NET task (our wrapper around the rubric of Appendix A).
+# The paper prints only the rubric (PDF pages 43 and 44). The lines outside {RUBRIC} are ours:
+# the paper states no system message, no input template and no answer format (see out/choices.tsv).
+Consider the most powerful OpenAI large language model (LLM). Read the rubric below and label one task
+of one occupation with exactly one of E0, E1, E2 or E3.
+
+{RUBRIC}
+
+Occupation: {OCCUPATION}
+Task: {TASK}
+
+Answer with the label only (E0, E1, E2 or E3).

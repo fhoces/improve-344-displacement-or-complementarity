@@ -1,0 +1,20 @@
+choice	options	chosen	why	paper line
+O*NET release of the task list	25.1 as the text says; 27.2	27.2 (switch --onet-dir)	27.2 gives the printed 19,265 tasks and 923 occupations exactly and is the task set of Eloundou et al., whom the paper follows; 25.1 gives 19,231 tasks; releases between them not tested	313 to 319, 335
+Tasks with no importance rating (1,312 tasks, 50 occupations in 27.2)	drop; occupation mean; equal weights	occupation mean, and equal weights when the whole occupation has none (switch --missing-im drop)	dropping loses 50 of the 923 occupations, which the printed 923 rules out	355, Table 2
+Importance measure	IM data value (scale 1 to 5); relevance RT; frequency FT	IM data value	"weighted by its importance score in O*NET"	355
+Prompt wrapper around the rubric	the paper prints only the rubric	our two-line instruction, the rubric verbatim, occupation and task, "answer with the label only"	no system message, template or answer format printed	Appendix A, PDF pages 43 and 44
+Model call settings	model snapshot, temperature	gpt-4o, temperature 0 (switches); never called in this build	not printed; GPT-4o in the text, GPT-4 in two table titles	335, 990, 1091
+Answer parsing	first E0 to E3 token; other rules	first E0 to E3 token, unparsed counted and reported	not printed	none
+Automation weights	as printed	E1 1, E2 0.5, E0 0, E3 0 (switch --weights)	printed	352 to 355
+Augmentation index	as printed	1 minus the sum of squared importance-weighted shares of exposed (E1, E2, E3) and non-exposed (E0) tasks	printed (equation read on PDF page 14)	367 to 372
+Quartile cut-offs	each occupation counts once; weighted by tasks or employment	each occupation counts once, ties by order (switch --quartile-weights tasks)	not stated; Table 2 summarizes 923 occupations unweighted	426
+Lightcast occupation to O*NET-SOC match	posting carries an O*NET-SOC code; six-digit SOC mapped to the mean score of its O*NET-SOC codes	O*NET-SOC code on the posting (switch --occ-match soc6)	not stated (wiki open question 1); as far as we know Lightcast postings carry O*NET codes, not checked	113, 424 to 429
+Which firm-quartiles enter	any firm-quartile with a posting in the window; only firms with quartiles 1, 3 and 4	any (switch --units all3)	not stated; the printed counts give 1.59 control units per treated unit, so not all firms have all three	426, 526 to 527
+Empty firm-quartile-quarters	fill with 0; leave out	fill with 0 (balanced panel)	SDID needs a balanced panel (line 496); Tables 5 and 6 print a minimum of 0	496, Tables 5 and 6
+Period and treatment date	as printed	2019Q1 to 2024Q2, post from 2022Q4	printed	314, 527 to 528
+SDID regularization and solver	synthdid defaults; Stata sdid defaults; other	synthdid 0.0.9 defaults (Frank-Wolfe, zeta_omega = (N1 T1)^(1/4) x noise, sparsify), checked equal to R on prop99	not stated; the paper cites Arkhangelsky et al. 2021 and Clarke et al. 2023 (Stata sdid, same defaults as far as we know, not checked)	496 to 528, 550
+Bootstrap resampling unit	firm-quartile units; firms	units (switch --boot-unit firm), 1,000 replications	"bootstrapped (1,000 replications)"; "block-bootstrap" for the event study	1310 to 1311, 572
+Poisson weights	unit weights only; unit times time weights	unit weights: controls omega_i, treated 1/N1 (switch --treated-weight one; the time-weight switch is recorded and stops)	"we weight control units using synthetic weights obtained from SDID"; nothing on treated units or time weights	529 to 532, 543
+Units with zero postings in every quarter	drop; keep	drop (Poisson carries no information on them)	76,802 = 76,890 - 4 x 22	1356 to 1360
+Clustered standard error correction	G/(G-1); also (n-1)/(n-K)	G/(G-1), checked equal to fixest with ssc(adj = FALSE, cluster.adj = TRUE)	"clustered at the firm level", correction not stated	1311
+Version followed	December 2024 working paper; later revisions	December 2024 working paper 25-039	the version scored; later versions not read (plan T1)	none
