@@ -5,8 +5,8 @@
 | Study | Displacement or Complementarity? The Labor Market Impact of Generative AI |
 | Authors | Wilbur Xinyuan Chen, Suraj Srinivasan and Saleh Zakerinia, 2024 |
 | Version used | Harvard Business School Working Paper 25-039, December 2024, 45 pages |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written from the paper; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written from the paper; mark "our code" |
 | Date | 11 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan and code) and Claude Opus 5.5 (coordination and checks), under the census project's improvement protocol |
 | Cost | About 8 dollars at list prices (search, plan and code 6.73; coordination and filing about 1.5) |
@@ -16,7 +16,7 @@
 The paper estimates that job postings fell about 17 percent for occupations most exposed to automation by
 generative AI, but the authors published no code, the job postings are commercial and the task labels were never
 published. This repository adds code, written from the paper, for every step from the O*NET task list to the
-estimate of Table 7, column 2, with every step the paper leaves open as a named switch. The new score of 4 means the
+estimate of Table 7, column 2, with every step the paper leaves open as a named switch. The new score of 3 means the
 whole calculation now exists as code; it cannot be run to the paper's number without the postings and the labels.
 
 ## 2. What the authors published
